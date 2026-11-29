@@ -773,6 +773,8 @@ http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
 #EXTINF:-1 tvg-id="370172" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/民视新闻.png",民视新闻台
 https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
+#EXTINF:-1 tvg-id="370172" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/民视新闻.png",民视新闻台
+https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="456556" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBS新闻.png",TVBS 新闻台
 https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
 #EXTINF:-1 tvg-id="456539" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中天娱乐.png",中天娱乐台
@@ -1249,3 +1251,27 @@ https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="cbsnews" group-title="国外中文" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",CBS News
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8?n=cbb6ade8ec26be2cf63d
+#EXTINF:-1 tvg-id="寰宇新闻台湾台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AF%B0%E5%AE%87%E6%96%B0%E9%97%BB%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",寰宇新闻台湾台
+https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="年代MUCH台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%B4%E4%BB%A3MUCH.png" group-title="港澳台",年代MUCH台
+https://hrtv.118138.xyz/hr/5bm05LujTVVDSA.m3u8
+#EXTINF:-1 tvg-id="民视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86.png" group-title="港澳台",民视
+https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+#EXTINF:-1 tvg-id="民视台湾台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",民视台湾台
+https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+#EXTINF:-1 tvg-id="民视第一台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80.png" group-title="港澳台",民视第一台
+https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+#EXTINF:-1 tvg-id="民视综艺台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA.png" group-title="港澳台",民视综艺台
+https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+#EXTINF:-1 tvg-id="靖天国际台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%96%E5%A4%A9%E5%9B%BD%E9%99%85.png" group-title="港澳台",靖天国际台
+https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+#EXTINF:-1 tvg-id="靖天育乐台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%96%E5%A4%A9%E8%82%B2%E4%B9%90.png" group-title="港澳台",靖天育乐台
+https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
+#EXTINF:-1 tvg-id="龙华洋片台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BE%99%E5%8D%8E%E6%B4%8B%E7%89%87.png" group-title="港澳台",龙华洋片台
+https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
+#EXTINF:-1 tvg-id="龙华卡通台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BE%99%E5%8D%8E%E5%8D%A1%E9%80%9A.png" group-title="港澳台",龙华卡通台
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+#EXTINF:-1 tvg-id="龙华日韩台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BE%99%E5%8D%8E%E6%97%A5%E9%9F%A9.png" group-title="港澳台",龙华日韩台
+https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
+#EXTINF:-1 tvg-id="龙祥时代台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BE%99%E7%A5%A5%E6%97%B6%E4%BB%A3.png" group-title="港澳台",龙祥时代台
+https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
