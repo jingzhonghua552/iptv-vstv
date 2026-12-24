@@ -185,8 +185,6 @@ http://192.151.150.154/live/cctv8k.m3u8
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 tvg-id="25" group-title="央视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN英语.png",CGTN 英语新闻
 http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
-#EXTINF:-1 tvg-id="CGTN America 美洲频道" group-title="央视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png",CGTN America 美洲频道
-https://emlcgtn-ioriver-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="21" group-title="央视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN西班牙语.png",CGTN 西班牙语
 http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 #EXTINF:-1 tvg-id="21" group-title="央视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN西班牙语.png",CGTN 西班牙语
@@ -843,10 +841,6 @@ https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
 http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1 tvg-id="456645" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png",台视新闻台
 http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-#EXTINF:-1 tvg-id="457311" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%89%E7%AB%8B%E6%88%8F%E5%89%A7.png",三立戏剧台
-http://61.221.215.25:8800/hls/41/index.m3u8
-#EXTINF:-1 tvg-id="410289" group-title="国外中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KBSWORLD.png",KBS World
-https://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:-1 tvg-id="410407" group-title="国外中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NBATV.png",NBA TV
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="539755" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京生活.png",北京生活频道
@@ -1097,8 +1091,6 @@ http://zh.sqitv.com:888/hls/30/index.m3u8
 http://123.207.224.130:123/henan/henan.php?id=hnxw
 #EXTINF:-1 tvg-id="539675" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%85%AC%E5%85%B1.png",河南公共频道
 http://110.42.52.180:6688/live/live.php?token=SB7GrY6k8n&id=hngg&zy.m3u8
-#EXTINF:-1 tvg-id="539829" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E4%B9%A1%E6%9D%91.png",河南乡村频道
-http://123.207.224.130:123/henan/henan.php?id=hnxc
 #EXTINF:-1 tvg-id="313" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png",黑龙江农业科教频道
 https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
 #EXTINF:-1 tvg-id="572488" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png",广东体育频道
@@ -1149,8 +1141,6 @@ https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 http://175.155.106.72:89/live1/live1.m3u8?zsicd
 #EXTINF:-1 tvg-id="乐至综合频道" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/jingzhonghua552/iptv-vstv@main/logos/%E4%B9%90%E8%87%B3%E7%BB%BC%E5%90%88%E9%A2%91%E9%81%93.png",乐至综合频道
 http://175.155.106.72:89/live1/live1.m3u8
-#EXTINF:-1 tvg-id="河北三佳购物频道" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三佳购物.png",河北三佳购物频道
-http://1.94.31.214/php/hebei.php?id=hbgg
 #EXTINF:-1 tvg-id="107" group-title="国外中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京国际.png",北京国际频道
 http://114.242.62.109:888/hls/27/index.m3u8
 #EXTINF:-1 tvg-id="107" group-title="国外中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京国际.png",北京国际频道
@@ -1353,20 +1343,14 @@ https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
 https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
 #EXTINF:-1 tvg-id="龙华戏剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华戏剧.png" group-title="港澳台",龙华戏剧
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8
-#EXTINF:-1 tvg-id="Asian Action" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB功夫.png" group-title="港澳台",Asian Action
-https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
 #EXTINF:-1 tvg-id="TVB 星河" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台",TVB 星河
 http://112.92.129.96:9898/hls/122/index.m3u8
 #EXTINF:-1 tvg-id="TVB 星河" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台",TVB 星河
 http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="TVB 星河" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB%E6%98%9F%E6%B2%B3.png" group-title="港澳台",TVB 星河
 http://cdn5.163189.xyz/163189/tvbxh2
-#EXTINF:-1 tvg-id="TVBe 翡翠娱乐台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBE.png" group-title="港澳台",TVBe 翡翠娱乐台
-https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
 #EXTINF:-1 tvg-id="TVBS 精采" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBS%E7%B2%BE%E9%87%87.png" group-title="港澳台",TVBS 精采
 http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
-#EXTINF:-1 tvg-id="TVBS 娱乐新闻台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/娱乐新闻.png" group-title="港澳台",TVBS 娱乐新闻台
-https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="TVB 新闻台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB无线新闻.png" group-title="港澳台",TVB 新闻台
 https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 #EXTINF:-1 tvg-id="TVB 翡翠台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVB%E7%BF%A1%E7%BF%A0.png" group-title="港澳台",TVB 翡翠台
@@ -1379,8 +1363,6 @@ http://cdn5.163189.xyz/163189/fct2
 https://hrtv.118138.xyz/hr/S01UVg.m3u8
 #EXTINF:-1 tvg-id="镜新闻台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/Mnews.png" group-title="港澳台",镜新闻台
 https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
-#EXTINF:-1 tvg-id="Now 新闻台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NOW%E6%96%B0%E9%97%BB.png" group-title="港澳台",Now 新闻台
-https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 #EXTINF:-1 tvg-id="now 星影台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/星影.png" group-title="港澳台",now 星影台
 https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 #EXTINF:-1 tvg-id="中天综合台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%A4%A9%E7%BB%BC%E5%90%88.png" group-title="港澳台",中天综合台
@@ -1401,8 +1383,6 @@ https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/m
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
 #EXTINF:-1 tvg-id="民视台湾台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE.png" group-title="港澳台",民视台湾台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
-#EXTINF:-1 tvg-id="民视第一台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E7%AC%AC%E4%B8%80.png" group-title="港澳台",民视第一台
-http://app.kds666.top:5566/api.php?id=42&s=3
 #EXTINF:-1 tvg-id="民视综艺台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%91%E8%A7%86%E7%BB%BC%E8%89%BA.png" group-title="港澳台",民视综艺台
 https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
 #EXTINF:-1 tvg-id="靖天国际台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%96%E5%A4%A9%E5%9B%BD%E9%99%85.png" group-title="港澳台",靖天国际台
@@ -1519,12 +1499,8 @@ http://192.151.150.154/live/jxtv7.m3u8
 http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/31048/index.m3u8
 #EXTINF:-1 tvg-id="586621" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江西少儿.png",江西少儿频道
 http://115.150.63.77:9902/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="245" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png",辽宁北方频道
-http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
 #EXTINF:-1 tvg-id="250" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E9%83%BD%E5%B8%82.png",辽宁都市频道
 http://dassby.qqff.top:99/live/辽宁都市/index.m3u8
-#EXTINF:-1 tvg-id="辽宁青少频道" group-title="地方台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E9%9D%92%E5%B0%91.png",辽宁青少频道
-http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
 #EXTINF:-1 tvg-id="368339" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/THRILL.png",THRILL
 https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
 #EXTINF:-1 tvg-id="456568" group-title="港澳台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%A3%AE%E6%B4%8B%E7%89%87.png",东森洋片台
